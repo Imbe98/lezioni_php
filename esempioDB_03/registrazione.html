@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Registrazione</title>
+    <style>
+        body   { font-family: Arial, sans-serif; max-width: 400px; margin: 60px auto; }
+        input  { display: block; width: 100%; padding: 8px; margin: 8px 0; box-sizing: border-box; }
+        button { padding: 10px 20px; background: #4CAF50; color: white; border: none; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+    <h2>Registrazione</h2>
+
+    <!--
+        action="registrazione.php" → quando clicchi il bottone, il browser
+        manda i dati di questo form a registrazione.php
+        method="POST" → i dati viaggiano nel corpo della richiesta (non nell'URL)
+    -->
+    <form method="POST" action="registrazione.php">
+
+        <label>Email:</label>
+        <!-- name="email" è il nome con cui PHP recupererà questo valore -->
+        <input type="email" name="email" required>
+
+        <label>Password:</label>
+        <input type="password" name="password" required>
+
+        <button type="submit">Registrati</button>
+    </form>
+
+    <br>
+    <a href="login.html">Hai già un account? Accedi</a>
+
+</body>
+</html>

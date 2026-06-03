@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+    <style>
+        body   { font-family: Arial, sans-serif; max-width: 400px; margin: 60px auto; }
+        input  { display: block; width: 100%; padding: 8px; margin: 8px 0; box-sizing: border-box; }
+        button { padding: 10px 20px; background: #2196F3; color: white; border: none; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+    <h2>Login</h2>
+
+    <form method="POST" action="login.php">
+
+        <label>Email:</label>
+        <input type="email" name="email" required>
+
+        <label>Password:</label>
+        <input type="password" name="password" required>
+
+        <button type="submit">Accedi</button>
+    </form>
+
+    <br>
+    <a href="registrazione.html">Non hai un account? Registrati</a>
+
+</body>
+</html>
